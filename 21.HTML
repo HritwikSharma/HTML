@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        .left{
+            float: left;
+            background-color: orange;
+            width: 20%;
+            padding: 20px;
+            border: 1px blue solid;
+        }
+        .main{
+            float: left;
+            background-color: whitesmoke;
+            width: 60%;
+            padding: 20px;
+            border: 1px blue solid;
+            text-align: center;
+        }
+        .right{
+            float: left;
+            background-color: green;
+            width: 20%;
+            padding: 20px;
+            border: 1px blue solid;
+        }
+        @media screen and (max-width:800px){
+            .left,.right,.main{
+                width: 100%;
+            }
+            .main{
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="left">
+        <p>Left Menu</p>
+    </div>
+    <div class="main">
+        <p>Main Menu</p>
+    </div>
+    <div class="right">
+        <p>Right Menu</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        .head{
+            color: gray;
+            background-color: lightgray;
+            width: 100%;
+            height: 100px;
+            font-size: 20px;
+            padding: 5px;
+            text-align: center;
+        }
+        .menu{
+            float: left;
+            text-align: center;
+            width: 15%;
+        }
+        .menu a{
+            color: black;
+            display: block;
+            margin-top: 10px;
+            margin-bottom: 40px;
+            padding: 8px;
+            font-size: 20px;
+            text-decoration: none;
+            background-color: lightgray;
+            width: 100%;
+            height: 40px;
+        }
+        .body{
+            float: left;
+            width: 60%;
+            font-size: 20px;
+            color: gray;
+            padding: 10px;
+        }
+        .about{
+            float: left;
+            margin-top: 10px;
+            font-size: 20px;
+            padding: 10px;
+            width: 25%;
+            color: gray;
+            background-color: lightgray;
+        }
+        .foot{
+            background-color: lightgray;
+            color: gray;
+            text-align: center;
+            padding: 10px;
+            margin-top: 100px;
+        }
+        @media only screen and (max-width:620px) {
+            .menu,.body,.about{
+                width: 100%;
+            }
+        }
+        .menu a:hover{
+            background-color: aqua;
+        }
+    </style>
+</head> 
+<body style="font-family: verdana;">
+    <div class="head">
+        <h1>Hello World</h1>
+    </div>
+    <div style="overflow: auto;">
+        <div class="menu">
+            <a href="#">Link1</a>
+            <a href="#">Link2</a>
+            <a href="#">Link3</a>
+            <a href="#">Link4</a>
+        </div>
+        <div class="body">
+            <h2>Lorem Ipsum</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat, reprehenderit praesentium incidunt quibusdam sapiente autem laboriosam velit! Mollitia quasi magnam quis praesentium laudantium dolore optio cumque, numquam alias ut maxime!</p>
+        </div>
+        <div class="about">
+            <h2 style="text-align: center;">About</h2>
+            <p style="padding: 5px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi deserunt repellat laborum, vero voluptatem aspernatur quaerat aperiam doloribus neque, voluptate iusto provident animi similique delectus architecto dolorum reiciendis numquam iste?</p>
+        </div>
+    </div>
+    <div class="foot">Copyright 2020</div>
+</body>
+</html>

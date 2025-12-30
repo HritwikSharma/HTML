@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table,th,td{
+            border: 1px solid palevioletred;
+            border-collapse: collapse;
+            border-radius: 5px;
+            border-style: dotted;
+        }
+        /* th,td{
+            background-color: #96d4d4; 
+        } */
+        th{
+            text-align: center;
+        }
+        tr :nth-child(even){
+            background-color: #96d4d4;
+        }
+        tr:hover{
+            background-color: brown;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <caption>Practice Table</caption>
+        <tr>
+            <th style="width: 40%;" colspan="2">Firstname</th>
+            <th style="width: 40%;">Lastname</th>
+            <th>Age</th>
+        </tr>
+        <tr style="height: 200px;">
+            <td>Jill</td>
+            <td>Smith</td>
+            <td>50</td>
+        </tr>
+        <tr style="height: 200px;">
+            <th>Eve</th>
+            <td>Jackson</td>
+            <td>94</td>
+        </tr>
+        <tr>
+            <th rowspan="2">Name</th>
+            <td>LOL</td>
+        </tr>
+        <tr><td>POL</td></tr>
+    </table>
+</body>
+</html>

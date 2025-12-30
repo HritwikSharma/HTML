@@ -1,0 +1,32 @@
+#co:link{
+    color: green;
+    background-color: transparent;
+    text-decoration: none;
+}
+#co:visited{
+    color: pink;
+    background-color: transparent;
+    text-decoration: none;
+}
+#co:hover{
+    color: red;
+    background-color: transparent;
+    text-decoration: underline;
+}
+#co:active{
+    color: yellow;
+    background-color: transparent;
+    text-decoration: underline;
+}
+#cd:link,#cd:visited{
+    background-color: #f44336;
+    color: white;
+    padding: 15px 25px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+}
+#cd:hover,#cd:active{
+    background-color: red;
+    color: white;
+}

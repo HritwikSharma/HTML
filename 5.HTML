@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link</title>
+    <link rel="stylesheet" href="5.a.css">
+</head>
+<body>
+    <p>Working on links</p>
+    <hr>
+    <p>Opens in a neew tab</p>
+    <a href="https://www.google.com" target="_blank">google</a>
+    <p>opens in the same tab</p>
+    <a href="https://www.google.com" target="_self">google</a>
+    <p>Absolute url are the ones were the link is given to a different website whereas in Relative url the link is given of a different page of the same website</p>
+    <a href="https://www.w3schools.com">Absolute url</a>
+    <P>now in relative url</P>
+    <a href="/css/default.csp">if on the w3schools then clicking on this link</a>
+    <hr>
+    <p>making an image as a link to a website when clicked</p>
+    <a href="https://www.google.com/"><img src="C:\Users\Hritwik\Desktop\1.jfif"></a>
+    <a href="mailto:hritwiksharma543@gmail.com">Mail Hritwik</a>
+    <p>Button as a link</p>
+    <button onclick="document.location
+    ='https://www.google.com/'">google</button>
+    <p>using titles</p>
+    <a href="https://www.google.com/" title="Google">Visit Google</a>
+    <hr>
+    <pre>Now we will start workning with the color setting of a link</pre>
+    <a href="https://www.facebook.com" title="Facebook" id="co" target="_blank">www.facebook.com</a>
+    <hr>
+    <p>Link Button</p>
+    <button onclick="document.location='https://facebook.com'" id="cd">Facebook</button>
+    <hr>
+    <p>Creating a bookmark to jump on a paricular page or part of the webpage</p>
+    <h2 id="c4">Chapter 4</h2>
+    <a href="#c4">Jump to chapter 4</a>
+    <p>a link can also be added to a bookmark</p>
+    <a href="https://www.facebook.com">Jump to chapter 4</a>
+    <hr>
+    <p>Use of image tag</p>
+    <img src="C:\Users\Hritwik\Desktop\1.jfif" alt="Cherry Blosssoms">
+    <br>
+    <img src="https://www.washingtonian.com/wp-content/uploads/2023/03/CherryBlossoms_StantonPark_20220325_7.jpg" alt="Not available" width="400px" height="400px">
+    <hr>
+    <p>The image will float to the right of the text<img src="C:\Users\Hritwik\Desktop\1.jfif" style="float: inline-end;width:200px;height: 200px; margin-left: 50px;"></p>
+    <pre>
+        Some Short forms
+        .APNG-animated portable network graphics
+        .GIF-Graphics Interchange Format
+        .ICO-Microsoft Icon
+        .JPEG,JPG,JFIF,PJPEG,PJP-Joint Photgraphic Expert Group Image
+        PNG-Portable Network graphics
+        SVG-Scalable Vector graphics
+    </pre>
+    <p>Image mapping: in this u define a particular section of the image and make it work like an link</p>
+    <img src="C:\Users\Hritwik\Desktop\1.jfif" alt="workplace" usemap="#cherry">
+    <map name="cherry">
+        <area shape="rect" coords="182,121,121,141" alt="cherry blossoms" href="https://www.google.com/">
+    </map>
+</body>
+</html>

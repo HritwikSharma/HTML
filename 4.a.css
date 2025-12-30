@@ -1,0 +1,14 @@
+#p1{
+    background-color: black;
+    color: lightblue;
+    font-family: 'Times New Roman', Times, serif;
+    border: 2px solid powderblue;
+    padding: 30px;
+    margin: 50px;
+    text-align: center;
+}
+#p2{
+    background-color: chartreuse;
+    color: aquamarine;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}

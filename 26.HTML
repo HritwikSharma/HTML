@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms</title>
+</head>
+<body>
+    <form action="25.HTML">
+        <label for="fname">First name:</label><br>
+        <input type="text" id="fname" placeholder="First Name" name="fname"><br>
+        <label for="lname">Last name:</label><br>
+        <input type="text" id="lname" placeholder="Last Name" name="lname"><br><br>
+        <input type="submit" value="Submit">
+    </form>
+    <pre>
+        There are different uses of input tag depending
+        on the type attribute
+    </pre>
+    <input type="checkbox"><br><br>
+    <!-- checkbox is used for selecting zero or multiple options -->
+    <input type="radio"><br><br>
+    <!--
+         radio is used for selecting one among many options
+    -->
+    <!-- 
+        technically you have to make the name of all the radio buttons similar so that you
+        can pick one 
+    -->
+    <input type="text"><br><br>
+    <input type="button" value="Submit"><br><br>
+    <!-- Use of radio button -->
+    <input type="radio" id="css" value="CSS" name="ll">
+    <label for="css">CSS</label><br>
+    <input type="radio" id="html" value="HTML" name="ll">
+    <label for="html">HTML</label><br>
+    <input type="radio" id="js" value="JavaScript" name="ll">
+    <label for="js">JavaScript</label><br>
+    <hr><hr>
+    <p>The Target attribute</p>
+    <p>The target attribute decides where to display the response that is recieved after sbmitting the form</p>
+    <pre>
+        _blank - display in a new tab or window
+        _self - display in the current window
+        _parent - the response is displayed in the parent frame
+        _top - the response is displayed in the full body of the window
+        framename - the response is displayed in a named frame
+        <!-- The default value of target is _self -->
+    </pre>
+</body>
+</html>

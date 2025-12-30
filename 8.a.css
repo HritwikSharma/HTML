@@ -1,0 +1,17 @@
+/* table,th,td{
+    border: 2px solid white;
+    border-collapse: collapse;
+    padding: 5px;
+    border-radius: 5px;
+    text-align: center;
+    color: black;
+} */
+th{
+    text-decoration: underline;
+}
+td{
+    font-family: 'Times New Roman', Times, serif;
+}
+th,td{
+    background-color: rgb(7, 222, 241);
+}

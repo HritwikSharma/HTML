@@ -1,0 +1,86 @@
+body{margin: 0;}
+#logo{
+    background-image: url(ace2.jpeg);
+    height: 99px;
+    width: 99px;
+    border-radius: 10px;
+    border-right: 2px black solid;
+    border: 1px black solid;
+}
+#helogin{
+    background-image: url(india.jpg);
+    height: 100px;
+    width: 100%;
+    background-size: 100% 100%;
+    margin-top: -10px;
+    display: flex;
+    flex-direction: row;
+}
+#logh{margin-left: 500px;}
+#helogin p{
+    text-align: center;
+    font-size: 40px;
+    padding-top: 30px;
+    font-family: inherit;
+    font-weight: bold;
+    font-weight: 600;
+    margin: 0px;
+}
+#box{
+    height: 400px;
+    width: 400px;
+    margin-left: 570px;
+    background-color: whitesmoke;
+    box-shadow: 5px 5px 20px 2px rgb(196, 196, 196);
+    border-radius: 10px;
+    margin-top: 80px;
+}
+#boxh{
+    background-color:rgb(255, 90, 29);
+    font-size: 40px;
+    /* margin: 10px 0px 60px 40px; */
+    /* width: 300px; */
+    margin-top: 80px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    display: flex;
+    flex-direction: row;
+}
+#log a{color: white;text-decoration: none;font-weight: 900;}
+#log{padding: 8px;margin-left: 140px;}
+#email{
+    padding: 10px;
+    margin-left: 40px;
+    margin-top: 50px;
+    border-radius: 5px;
+    border: 1px white solid;
+    box-shadow: 2px 2px 5px 2px rgb(196, 196, 196);
+    width: 300px;
+}
+#email:hover{border: 1px black solid;}
+#pass{
+    padding: 10px;
+    margin-left: 40px;
+    width: 300px;
+    margin-top: 20px;
+    border-radius: 5px;
+    border: 1px white solid;
+    box-shadow: 2px 2px 5px 2px rgb(196, 196, 196);
+}
+#pass:hover{border: 1px black solid;}
+.login-box-link1{
+    margin-top: 80px;
+    margin-left: 50px;
+    color: royalblue;
+    text-decoration: none;
+}
+.login-box-link1:hover{color: blue;text-decoration: underline;}
+.login-box-link2{
+    /* margin-left: 110px; */
+    color: royalblue;
+    text-decoration: none;
+}
+.login-box-link2:hover{color: blue;text-decoration: underline;}
+#login-box-link-div{
+    margin-top: 50px;
+}

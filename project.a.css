@@ -1,0 +1,31 @@
+#nav-bar{
+    background-color: black;
+    color: greenyellow;
+    font-family: 'Gill Sans MT';
+    margin:-8px;
+    padding-bottom: 10px;
+}
+
+
+.nav-element{
+    /* margin-right: 70px; */
+    padding: 10px;
+    margin-left : 88px;
+    vertical-align:text-bottom;
+    color: white;
+    text-decoration: none;
+}
+body{
+    background-color:rgb(60, 201, 252);
+}
+.nav-element:hover {
+    background-color: aqua;
+    color: red;
+    text-decoration: none;
+}
+
+.items{
+    padding: 20px;
+    border: 2px solid black;
+}
+.items 

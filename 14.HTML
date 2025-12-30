@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function lol(){
+            document.getElementById("pol").innerHTML="Hello Hritwik";
+        }
+        function lol1(){
+            document.getElementById("pol").innerHTML="Hello User";
+        }
+    </script>
+    <p id="pol">Hello User</p>
+    <button type="button" onclick="lol()">Hritwik</button>
+    <button onclick="lol1()">User</button>
+    <p id="l">Hello</p>
+    <button type="button" onclick="document.getElementById('l').innerHTML='Hello Hritwik'">Assemble</button>
+    <hr>
+    <pre>
+        using js for image change
+    </pre>
+    <script>
+    function col(c) {
+        var pic;
+        if (c==0){
+            pic= "boff.png"
+        }
+        else {
+            pic= "bon.png"
+        }
+        document.getElementById('change').src= pic;
+    }
+    </script>
+    <img id="change" src="bon.png" height="500px" width="500px"><br>
+    <p>
+    <button type="button" onclick="col(0)">Ace</button>
+    <button type="button" onclick="col(1)">Ace1</button>
+    </p>
+    <hr>
+</body>
+</html>

@@ -1,0 +1,32 @@
+body{margin: 0;}
+#nav-bar{
+    display: flex;
+    flex-direction: row;
+    background-color:#8458B3;
+}
+#nav-bar-img{
+    background-image: url(ace2.jpeg);
+    height: 45px;
+    width: 49px;
+    margin-left: 5px;
+    border-radius: 5px;
+    border: 2px black solid;
+}
+.nav-bar-link{
+    margin-top: 10px;
+    font-size: 25px;
+    margin-left: 100px;
+}
+.nav-bar-link a{
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+#nav-bar>:nth-child(2).nav-bar-link a{
+    color: black;
+    background-color: #a28089;
+}
+.nav-bar-link a:hover{
+    background-color:#a28089;
+    color: black;
+}
